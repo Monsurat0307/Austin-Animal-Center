@@ -1,4 +1,3 @@
-# Austin-Animal-Center
 # Austin Animal Centers - Data Analysis Project
 
 ## Project Overview
